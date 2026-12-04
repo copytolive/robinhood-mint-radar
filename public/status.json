@@ -1,100 +1,17 @@
 {
-  "best_live_observation": {
-    "action": "WAIT",
-    "collection": "0xfebd33b7ec837716518614c7e79647ad1f60f35a",
-    "execution": {
-      "source": null,
-      "state": "UNAVAILABLE",
-      "url": null
-    },
-    "explorer_url": "https://robinhoodchain.blockscout.com/address/0xfebd33b7ec837716518614c7e79647ad1f60f35a",
-    "hard_gates": [
-      "NFT_RELEVANCE_NOT_PASS",
-      "SAFETY_REVIEW_REQUIRED",
-      "TRUSTED_EXECUTION_SURFACE_UNAVAILABLE",
-      "MARKET_EVIDENCE_UNAVAILABLE"
-    ],
-    "market": {
-      "reason": "OPENSEA_API_KEY_NOT_CONFIGURED",
-      "state": "UNAVAILABLE"
-    },
-    "metrics": {
-      "acceleration_5m": 1.0,
-      "mints_15m": 12,
-      "mints_1m": 12,
-      "mints_5m": 12,
-      "mints_60m": 12,
-      "raw_units_1m": 12,
-      "raw_units_5m": 12,
-      "recent_mint_concentration": 0.25,
-      "unique_recent_minters": 4,
-      "velocity_1m": 12.0,
-      "velocity_5m": 2.4
-    },
-    "mint_price_eth": 0.0,
-    "mint_price_source": "OBSERVED_MINT_TX_VALUE_ZERO",
-    "name": "Pop Art Patchwork",
-    "opensea_url": "https://opensea.io/assets/robinhood/0xfebd33b7ec837716518614c7e79647ad1f60f35a",
-    "ownership": {
-      "reason": "BLOCKSCOUT_HOLDERS_ERROR:HTTPError",
-      "source": "BLOCKSCOUT_V2",
-      "state": "UNAVAILABLE"
-    },
-    "predicted_probability": 0.2343,
-    "qualification_path": null,
-    "qualified": false,
-    "relevance": {
-      "confidence": "LOW",
-      "reasons": [
-        "COLLECTIBLE_RELEVANCE_NOT_PROVEN"
-      ],
-      "state": "REVIEW"
-    },
-    "safety": {
-      "capabilities": [],
-      "confidence": "MEDIUM",
-      "contract_name": null,
-      "hard_risks": [],
-      "owner": "0x10c689a1c96baff3bc080ae08fb35c8ca9597b4a",
-      "owner_active": true,
-      "proxy": null,
-      "review_risks": [
-        "VERIFICATION_UNAVAILABLE"
-      ],
-      "state": "REVIEW",
-      "verified": null
-    },
-    "score": 48,
-    "score_parts": {
-      "acceleration": 7,
-      "distribution": 0,
-      "holder_growth": 2,
-      "mint_velocity": 18,
-      "price_asymmetry": 15,
-      "safety": 4,
-      "secondary_liquidity": 0,
-      "sell_through": 2
-    },
-    "sell_through": 0.213,
-    "standard": "ERC721",
-    "supply": {
-      "max_supply": 4000,
-      "total_supply": 852
-    },
-    "ticker": "PAP"
-  },
+  "best_live_observation": null,
   "capital_deployed_usd": 0,
   "chain": {
     "active_rpc": "https://rpc.mainnet.chain.robinhood.com",
     "chain_id": 4663,
     "confirmations": 10,
     "hoodsea_launchpad": "0xa1e9DAB10a4DED224c090c73B09b6658Cc69331b",
-    "latest_block": 129757061,
-    "latest_block_age_seconds": 0,
+    "latest_block": 130069151,
+    "latest_block_age_seconds": 1,
     "name": "Robinhood Chain",
     "rpc": "https://rpc.mainnet.chain.robinhood.com",
     "rpc_failovers": 0,
-    "safe_block": 129757051,
+    "safe_block": 130069141,
     "seaport_1_6": "0x0000000000000068F116a894984e2DB1123eB395"
   },
   "db": {
@@ -104,7 +21,7 @@
     "journal_mode": "wal"
   },
   "diagnostics": [],
-  "generated_at": 1796380686,
+  "generated_at": 1796412441,
   "learning": {
     "brier": null,
     "calibration_curve": [],
@@ -136,113 +53,28 @@
   "prediction_mae": null,
   "realized_net_usd": 0,
   "scan": {
-    "analysis_age_seconds": 1.068,
-    "analysis_rows_considered": 1,
+    "analysis_age_seconds": 0.108,
+    "analysis_rows_considered": 0,
     "analysis_rows_pruned": 4,
     "blocks_processed": 120,
-    "duration_seconds": 2.481,
-    "from_block": 129756908,
+    "duration_seconds": 0.712,
+    "from_block": 130069017,
     "heavy_db_metrics_state": "DEFERRED_TO_DOCTOR_OR_MAINTENANCE",
     "hoodsea_launches_stored": null,
     "irrelevant_filtered": 0,
-    "lag_blocks": 24,
-    "lag_seconds": 3,
-    "live_observations": 1,
-    "next_block": 129757028,
+    "lag_blocks": 5,
+    "lag_seconds": 1,
+    "live_observations": 0,
+    "next_block": 130069137,
     "qualification_queue_overflow": 0,
     "qualified_candidates": 0,
     "secondary_sales_stored": null,
-    "to_block": 129757027,
+    "to_block": 130069136,
     "total_mint_units_stored": null
   },
   "schema_version": "1.3",
-  "status": "SCANNING 129756908-129757027",
+  "status": "SCANNING 130069017-130069136",
   "wallet_execution": "MANUAL_ONLY",
-  "watchlist": [
-    {
-      "action": "WAIT",
-      "collection": "0xfebd33b7ec837716518614c7e79647ad1f60f35a",
-      "execution": {
-        "source": null,
-        "state": "UNAVAILABLE",
-        "url": null
-      },
-      "explorer_url": "https://robinhoodchain.blockscout.com/address/0xfebd33b7ec837716518614c7e79647ad1f60f35a",
-      "hard_gates": [
-        "NFT_RELEVANCE_NOT_PASS",
-        "SAFETY_REVIEW_REQUIRED",
-        "TRUSTED_EXECUTION_SURFACE_UNAVAILABLE",
-        "MARKET_EVIDENCE_UNAVAILABLE"
-      ],
-      "market": {
-        "reason": "OPENSEA_API_KEY_NOT_CONFIGURED",
-        "state": "UNAVAILABLE"
-      },
-      "metrics": {
-        "acceleration_5m": 1.0,
-        "mints_15m": 12,
-        "mints_1m": 12,
-        "mints_5m": 12,
-        "mints_60m": 12,
-        "raw_units_1m": 12,
-        "raw_units_5m": 12,
-        "recent_mint_concentration": 0.25,
-        "unique_recent_minters": 4,
-        "velocity_1m": 12.0,
-        "velocity_5m": 2.4
-      },
-      "mint_price_eth": 0.0,
-      "mint_price_source": "OBSERVED_MINT_TX_VALUE_ZERO",
-      "name": "Pop Art Patchwork",
-      "opensea_url": "https://opensea.io/assets/robinhood/0xfebd33b7ec837716518614c7e79647ad1f60f35a",
-      "ownership": {
-        "reason": "BLOCKSCOUT_HOLDERS_ERROR:HTTPError",
-        "source": "BLOCKSCOUT_V2",
-        "state": "UNAVAILABLE"
-      },
-      "predicted_probability": 0.2343,
-      "qualification_path": null,
-      "qualified": false,
-      "relevance": {
-        "confidence": "LOW",
-        "reasons": [
-          "COLLECTIBLE_RELEVANCE_NOT_PROVEN"
-        ],
-        "state": "REVIEW"
-      },
-      "safety": {
-        "capabilities": [],
-        "confidence": "MEDIUM",
-        "contract_name": null,
-        "hard_risks": [],
-        "owner": "0x10c689a1c96baff3bc080ae08fb35c8ca9597b4a",
-        "owner_active": true,
-        "proxy": null,
-        "review_risks": [
-          "VERIFICATION_UNAVAILABLE"
-        ],
-        "state": "REVIEW",
-        "verified": null
-      },
-      "score": 48,
-      "score_parts": {
-        "acceleration": 7,
-        "distribution": 0,
-        "holder_growth": 2,
-        "mint_velocity": 18,
-        "price_asymmetry": 15,
-        "safety": 4,
-        "secondary_liquidity": 0,
-        "sell_through": 2
-      },
-      "sell_through": 0.213,
-      "standard": "ERC721",
-      "supply": {
-        "max_supply": 4000,
-        "total_supply": 852
-      },
-      "ticker": "PAP"
-    }
-  ],
+  "watchlist": [],
   "win_rate_pct": 0.0
 }
